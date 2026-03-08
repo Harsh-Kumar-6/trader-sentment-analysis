@@ -1,0 +1,4 @@
+sentiment_bin,Days,Avg_PnL,Win_Rate,Avg_Leverage,Avg_Trades,Long_Ratio
+Fear,105,39012.054,0.329,,792.733,0.143
+Greed,307,15847.885,0.385,,294.121,0.051
+Neutral,67,19297.324,0.332,,562.478,0.12
